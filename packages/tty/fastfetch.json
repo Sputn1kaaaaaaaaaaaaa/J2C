@@ -1,0 +1,16 @@
+{
+    "url": "https://github.com/fastfetch-cli/fastfetch",
+    "deps": [
+        "git",
+        "cmake",
+        "gcc",
+        "bash"
+    ],
+    "command-sequence": [
+        "git clone https://github.com/fastfetch-cli/fastfetch /root/fastfetch",
+        "cmake -S /root/fastfetch -B /root/fastfetch/build",
+        "cmake --build /root/fastfetch/build",
+        "cmake --install /root/fastfetch/build",
+        "rm -rf /root/fastfetch"
+    ]
+}

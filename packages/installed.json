@@ -1,0 +1,6 @@
+{
+    "fastfetch": {
+        "dir": "/usr/bin",
+        "exec": "fastfetch"
+    }
+}

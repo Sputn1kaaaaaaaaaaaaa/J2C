@@ -1,0 +1,17 @@
+{
+    "url": "https://github.com/abishekvashok/cmatrix",
+    "deps": [
+        "gcc",
+        "git",
+        "cmake",
+        "bash",
+        "ncurses"
+    ],
+    "command-sequence": [
+        "git clone https://github.com/abishekvashok/cmatrix /root/cmatrix",
+        "cmake -S /root/cmatrix -B /root/cmatrix/build",
+        "cmake --build /root/cmatrix/build",
+        "cmake --install /root/cmatrix/build",
+        "rm -rf /root/cmatrix"
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "fastfetch": {
+        "blacklisted": false,
+        "folder": "tty"
+    },
+    "cmatrix": {
+        "blacklisted": false,
+        "folder": "tty"
+    }
+}
