@@ -1,6 +1,3 @@
 {
-    "fastfetch": {
-        "dir": "/usr/bin",
-        "exec": "fastfetch"
-    }
+    "_comment": "Auto generated; do not edit."
 }
